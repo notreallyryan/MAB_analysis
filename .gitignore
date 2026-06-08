@@ -1,2 +1,7 @@
 04-intermediates/*/*
 !04-intermediates/.gitkeep
+05-results/01a-mixed-short-raw-multi/multiqc_data/*
+05-results/01b-separate-long-raw-multi/multiqc_data/*
+05-results/01c-separate-short-raw-multi/multiqc_data/*
+05-results/02b-separated-short-fastp-multi/multiqc_data/*
+05-results/assembly_level_qc/multiqc_data/*
