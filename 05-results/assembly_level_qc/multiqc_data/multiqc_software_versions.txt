@@ -1,2 +1,0 @@
-Sample	BUSCO
-BUSCO	5.4.3
